@@ -1,0 +1,494 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Mimmo's Fashion Hub</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<!-- Google Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+		<!-- Font Awesome for WhatsApp icon -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
+	</head>
+	<body class="landing is-preload">
+
+		<!-- Page Wrapper -->
+		<div id="page-wrapper">
+
+			<!-- Header -->
+			<header id="header" class="alt">
+								<h1><a href="index.html" class="brand-name"><span>Mimmo's</span> Fashion Hub</a></h1>
+				<nav id="nav">
+					<ul>
+						<li class="special">
+							<a href="#menu" class="menuToggle"><span>Menu</span></a>
+							<div id="menu">
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="#gallery" class="scrolly">Gallery</a></li>
+									<li><a href="#new-arrivals" class="scrolly">New In</a></li>
+									<li><a href="#about" class="scrolly">About</a></li>
+									<li><a href="#two" class="scrolly">Our Story</a></li>
+									<li><a href="#testimonials" class="scrolly">Reviews</a></li>
+									<li><a href="#cta" class="scrolly">Order Now</a></li>
+									<li><a href="https://www.instagram.com/_f.r.a.n_254" target="_blank">Instagram</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</nav>
+			</header>
+
+			<!-- Banner -->
+			<section id="banner">
+				<div class="inner">
+										<h2 class="hero-title"><span>Mimmo's</span><br>Fashion Hub</h2>
+					<p>Dress with intention.<br />
+					Look like yourself, only better.</p>
+					<ul class="actions special">
+						<li><a href="#gallery" class="button primary scrolly">Shop the Look</a></li>
+					</ul>
+				</div>
+				
+			</section>
+
+			<!-- Gallery Section -->
+			<section id="gallery">
+				<div class="inner">
+					<header class="major">
+						<h2>The Collection</h2>
+						<p>Browse by category</p>
+					</header>
+
+					<!-- Category Tabs -->
+					<div class="gallery-tabs">
+						<button class="gallery-tab active" data-category="all">All</button>
+						<button class="gallery-tab" data-category="tops">Tops</button>
+						<button class="gallery-tab" data-category="bottoms">Trousers &amp; Skirts</button>
+						<button class="gallery-tab" data-category="shoes">Shoes</button>
+						<button class="gallery-tab" data-category="accessories">Accessories</button>
+					</div>
+
+					<!-- ALL -->
+					<div class="gallery-category active" id="cat-all">
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 1,500">
+							<img src="images/header1.webp" alt="Top 01" loading="lazy" />
+							<div class="item-overlay"><span>Tops</span><span class="item-price">KShs 1,500</span></div>
+						</div>
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 2,200">
+							<img src="images/bottom.webp" alt="Bottom 01" loading="lazy" />
+							<div class="item-overlay"><span>Trousers &amp; Skirts</span><span class="item-price">KShs 2,200</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 3,500">
+							<img src="images/shoe.webp" alt="Shoe 01" loading="lazy" />
+							<div class="item-overlay"><span>Shoes</span><span class="item-price">KShs 3,500</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 800">
+							<img src="images/accessory.webp" alt="Accessory 01" loading="lazy" />
+							<div class="item-overlay"><span>Accessories</span><span class="item-price">KShs 800</span></div>
+						</div>
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 1,800">
+							<img src="images/top.webp" alt="Top 02" loading="lazy" />
+							<div class="item-overlay"><span>Tops</span><span class="item-price">KShs 1,800</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 2,500">
+							<img src="images/bottom1.webp" alt="Bottom 02" loading="lazy" />
+							<div class="item-overlay"><span>Trousers &amp; Skirts</span><span class="item-price">KShs 2,500</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 4,000">
+							<img src="images/shoe1.webp" alt="Shoe 02" loading="lazy" />
+							<div class="item-overlay"><span>Shoes</span><span class="item-price">KShs 4,000</span></div>
+						</div>
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 1,200">
+							<img src="images/accessory1.webp" alt="Accessory 02" loading="lazy" />
+							<div class="item-overlay"><span>Accessories</span><span class="item-price">KShs 1,200</span></div>
+						</div>
+					</div>
+
+					<!-- TOPS -->
+					<div class="gallery-category" id="cat-tops">
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 1,500">
+							<img src="images/top1.webp" alt="Top 01" loading="lazy" />
+							<div class="item-overlay"><span>Top</span><span class="item-price">KShs 1,500</span></div>
+						</div>
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 1,800">
+							<img src="images/top2.webp" alt="Top 02" loading="lazy" />
+							<div class="item-overlay"><span>Top</span><span class="item-price">KShs 1,800</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 1,600">
+							<img src="images/top3.webp" alt="Top 03" loading="lazy" />
+							<div class="item-overlay"><span>Top</span><span class="item-price">KShs 1,600</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 2,000">
+							<img src="images/top4.webp" alt="Top 04" loading="lazy" />
+							<div class="item-overlay"><span>Top</span><span class="item-price">KShs 2,000</span></div>
+						</div>
+						<!-- Add more tops here -->
+					</div>
+
+					<!-- BOTTOMS -->
+					<div class="gallery-category" id="cat-bottoms">
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 2,200">
+							<img src="images/trou.webp" alt="Bottom 01" loading="lazy" />
+							<div class="item-overlay"><span>Trouser / Skirt</span><span class="item-price">KShs 2,200</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 1,900">
+							<img src="images/trou1.webp" alt="Bottom 02" loading="lazy" />
+							<div class="item-overlay"><span>Trouser / Skirt</span><span class="item-price">KShs 1,900</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 2,500">
+							<img src="images/trou2.webp" alt="Bottom 03" loading="lazy" />
+							<div class="item-overlay"><span>Trouser / Skirt</span><span class="item-price">KShs 2,500</span></div>
+						</div>
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 2,800">
+							<img src="images/trou3.webp" alt="Bottom 04" loading="lazy" />
+							<div class="item-overlay"><span>Trouser / Skirt</span><span class="item-price">KShs 2,800</span></div>
+						</div>
+						<!-- Add more bottoms here -->
+					</div>
+
+					<!-- SHOES -->
+					<div class="gallery-category" id="cat-shoes">
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 3,500">
+							<img src="images/shoe2.webp" alt="Shoe 01" loading="lazy" />
+							<div class="item-overlay"><span>Shoes</span><span class="item-price">KShs 3,500</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 4,200">
+							<img src="images/shoe3.webp" alt="Shoe 02" loading="lazy" />
+							<div class="item-overlay"><span>Shoes</span><span class="item-price">KShs 4,200</span></div>
+						</div>
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 5,000">
+							<img src="images/shoe4.webp" alt="Shoe 03" loading="lazy" />
+							<div class="item-overlay"><span>Shoes</span><span class="item-price">KShs 5,000</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 3,800">
+							<img src="images/shoe5.webp" alt="Shoe 04" loading="lazy" />
+							<div class="item-overlay"><span>Shoes</span><span class="item-price">KShs 3,800</span></div>
+						</div>
+						<!-- Add more shoes here -->
+					</div>
+
+					<!-- ACCESSORIES -->
+					<div class="gallery-category" id="cat-accessories">
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 800">
+							<img src="images/accessory2.webp" alt="Accessory 01" loading="lazy" />
+							<div class="item-overlay"><span>Accessory</span><span class="item-price">KShs 800</span></div>
+						</div>
+						<div class="gallery-item tall" onclick="openLightbox(this)" data-price="KShs 1,200">
+							<img src="images/accessory3.webp" alt="Accessory 02" loading="lazy" />
+							<div class="item-overlay"><span>Accessory</span><span class="item-price">KShs 1,200</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 950">
+							<img src="images/accessory4.webp" alt="Accessory 03" loading="lazy" />
+							<div class="item-overlay"><span>Accessory</span><span class="item-price">KShs 950</span></div>
+						</div>
+						<div class="gallery-item" onclick="openLightbox(this)" data-price="KShs 700">
+							<img src="images/accessory5.webp" alt="Accessory 04" loading="lazy" />
+							<div class="item-overlay"><span>Accessory</span><span class="item-price">KShs 700</span></div>
+						</div>
+						<!-- Add more accessories here -->
+					</div>
+
+				</div>
+			</section>
+
+			<!-- New Arrivals Section -->
+			<section id="new-arrivals" class="wrapper style-editorial new-arrivals-section">
+				<div class="inner">
+					<header class="major">
+						<h2>New Arrivals at Mimmo's</h2>
+						
+					</header>
+					
+					<div class="new-arrivals-grid">
+						<!-- Large Featured Item -->
+						<div class="gallery-item na-featured" onclick="openLightbox(this)">
+							<img src="images/fran9.png" alt="Featured New Arrival" loading="lazy" />
+							<div class="item-overlay">
+								<span>New Dress</span>
+								<span class="item-price">KShs 3,800</span>
+							</div>
+						</div>
+						
+						<!-- Stacked Secondary Items -->
+						<div class="na-secondary-col">
+							<div class="gallery-item na-secondary" onclick="openLightbox(this)">
+								<img src="images/fran5.png" alt="New Arrival 2" loading="lazy" />
+								<div class="item-overlay">
+									<span>Blouse</span>
+									<span class="item-price">KShs 2,200</span>
+								</div>
+							</div>
+							<div class="gallery-item na-secondary" onclick="openLightbox(this)">
+								<img src="images/fran8.png" alt="New Arrival 3" loading="lazy" />
+								<div class="item-overlay">
+									<span>Heels</span>
+									<span class="item-price">KShs 4,500</span>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="section-action">
+						<a href="#gallery" class="button primary scrolly">Explore All Categories</a>
+					</div>
+				</div>
+			</section>
+
+			
+
+			<!-- Lightbox -->
+			<div id="lightbox">
+				<button id="lightbox-close" onclick="closeLightbox()">&times;</button>
+				<img id="lightbox-img" src="" alt="Fashion item" />
+			</div>
+
+			<!-- About — Meet Fraciah -->
+			<section id="about" class="about-section">
+				<div class="about-image">
+					<img src="assets/css/images/fran6.png" alt="Fraciah — founder of Mimmo's Fashion Hub" />
+				</div>
+				<div class="about-content">
+					<p class="about-eyebrow">The face behind the brand</p>
+					<h2>Meet Fraciah</h2>
+					<p>I'm fashion-obsessed and on a mission to make stylish dressing accessible to every woman. Mimmo's Fashion Hub is my little corner of the internet where great pieces meet fair prices.</p>
+					<p>Every item I stock is something I'd wear myself. I hand-pick each piece with care, style, and realpeople in mind. Whether you're dressing for a boardroom or a weekend brunch, I've got you.</p>
+					<a href="https://wa.me/254726724205?text=Hi%20Fraciah%2C%20I'd%20love%20to%20know%20more%20about%20Mimmo's!" target="_blank" class="button primary">Chat With Me</a>
+				</div>
+			</section>
+
+			<!-- Two — Spotlight / Collections: Meet Fraciah & Mimmo's Story -->
+<section id="two" class="wrapper alt style2">
+    <section class="spotlight">
+        <div class="image"><img src="images/Fran.webp" alt="Fraciah - Founder, Mimmo's Fashion Hub" /></div>
+        <div class="content">
+            <h2>Behind the Brand</h2>
+           
+            <p>At Mimmo's, every item is chosen with intention. I believe fashion should celebrate who you are, and I'm here to guide you in discovering looks that make you feel unstoppable.</p>
+        </div>
+    </section>
+    <section class="spotlight">
+        <div class="image"><img src="assets/css/images/banner2.png" alt="Curated by Fraciah" /></div>
+        <div class="content">
+            <h2>Curated With Love</h2>
+            <p>Mimmo's Fashion Hub is about creating moments of confidence. I personally curate each collection to ensure quality, style, and versatility. Whether you're searching for the perfect outfit for a special event or everyday essentials that elevate your look, I've got you covered.</p>
+            <p>Join our growing family and experience fashion that understands you. Every piece tells a story, and I'd love for you to be part of it.</p>
+        </div>
+    </section>
+    <section class="spotlight">
+        <div class="image"><img src="assets/css/images/banner1.png" alt="Connect With Fraciah" /></div>
+        <div class="content">
+            <h2>Connect With Us</h2>
+            <p>Let's build a wardrobe that reflects your best self. Welcome to Mimmo's Fashion Hub, where fashion meets heart.</p>
+        </div>
+    </section>
+</section>
+
+			
+
+			<!-- Three — Why Shop With Us -->
+			<section id="three" class="wrapper style3 special">
+				<div class="inner">
+					<header class="major">
+						<h2>Why Shop at Mimmo's?</h2>
+						<p>A whole experience built around you.</p>
+					</header>
+					<ul class="features">
+						<li class="icon fa-star">
+							<h3>Curated Pieces</h3>
+							<p>Every item is hand-picked for quality, style, and wearability. No fillers — only pieces worth wearing.</p>
+						</li>
+						<li class="icon solid fa-tag">
+							<h3>Fair Prices</h3>
+							<p>Quality fashion doesn't have to break the bank. We keep our prices honest and accessible.</p>
+						</li>
+						<li class="icon solid fa-shipping-fast">
+							<h3>Fast Delivery</h3>
+							<p>Based in Nairobi. Orders dispatched quickly — within the city or upcountry via reliable couriers.</p>
+						</li>
+						<li class="icon brands fa-whatsapp">
+							<h3>Easy Ordering</h3>
+							<p>Just WhatsApp us. No complicated checkout — pick what you love, message us, and we sort the rest.</p>
+						</li>
+						<li class="icon fa-heart">
+							<h3>Personal Styling</h3>
+							<p>Not sure what works for you? Reach out — Fraciah will help you put together an outfit you'll love.</p>
+						</li>
+						<li class="icon fa-camera">
+							<h3>New Arrivals Weekly</h3>
+							<p>Follow our Instagram for the freshest drops. New pieces added every week — don't miss out.</p>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<!-- Testimonials -->
+			<section id="testimonials" class="testimonials-section">
+				<div class="testimonials-inner">
+					<header class="testimonials-header">
+						<p class="about-eyebrow">Happy customers</p>
+						<h2>What our clients are saying</h2>
+					</header>
+					<div class="testimonials-grid">
+						<div class="testimonial-card">
+							<div class="testimonial-quote">&ldquo;</div>
+							<p>Fraciah helped me build an entire wardrobe from scratch. She has such good taste and the prices are honestly unbeatable. I'll never shop anywhere else!</p>
+							<div class="testimonial-author">
+								<strong>Amina K.</strong>
+								<span>Nairobi</span>
+							</div>
+						</div>
+						<div class="testimonial-card">
+							<div class="testimonial-quote">&ldquo;</div>
+							<p>The delivery was so fast and everything looked even better in person. I got so many compliments at the office. Mimmo's is a whole vibe.</p>
+							<div class="testimonial-author">
+								<strong>Cynthia W.</strong>
+								<span>Westlands</span>
+							</div>
+						</div>
+						<div class="testimonial-card">
+							<div class="testimonial-quote">&ldquo;</div>
+							<p>I was nervous buying clothes online but Fraciah sent me photos, helped me with sizing and even suggested a whole outfit. 10/10 customer service.</p>
+							<div class="testimonial-author">
+								<strong>Grace M.</strong>
+								<span>Mombasa</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Instagram Strip -->
+			<div class="insta-strip">
+				<a href="https://www.instagram.com/_f.r.a.n_254" target="_blank">
+					<i class="fab fa-instagram"></i> Follow us on Instagram — @_f.r.a.n_254
+				</a>
+			</div>
+
+			<!-- CTA -->
+			<section id="cta" class="wrapper style4">
+				<div class="inner">
+					<header>
+						<h2>Ready to Refresh Your Wardrobe?</h2>
+						<p>Drop us a message on WhatsApp and let's find your next favourite outfit.</p>
+					</header>
+					<ul class="actions stacked">
+						<li>
+							<a href="https://wa.me/254726724205?text=Hi%20Fraciah%2C%20I%20saw%20your%20fashion%20page%20and%20I%27m%20interested%20in%20an%20item!" 
+							   class="button fit primary" target="_blank">
+								<i class="fab fa-whatsapp"></i> &nbsp;Order via WhatsApp
+							</a>
+						</li>
+						<li>
+							<a href="https://www.instagram.com/_f.r.a.n_254" class="button fit" target="_blank">
+								View on Instagram
+							</a>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<!-- Footer -->
+			<footer id="footer">
+				<ul class="icons">
+					<li>
+						<a href="https://www.instagram.com/_f.r.a.n_254" target="_blank" class="icon brands fa-instagram">
+							<span class="label">Instagram</span>
+						</a>
+					</li>
+					<li>
+						<a href="https://wa.me/254726724205" target="_blank" class="icon brands fa-whatsapp">
+							<span class="label">WhatsApp</span>
+						</a>
+					</li>
+					<li>
+						<a href="mailto:mimmosfashionhub@gmail.com" class="icon solid fa-envelope">
+							<span class="label">Email</span>
+						</a>
+					</li>
+				</ul>
+				<ul class="copyright">
+					<li>&copy; Mimmo's Fashion Hub</li>
+					<li>Built and Designed by Nimm (0704555713)</li>
+					<li>Nairobi, Kenya</li>
+				</ul>
+			</footer>
+
+		</div><!-- end #page-wrapper -->
+
+		<!-- Floating WhatsApp Button -->
+		<a href="https://wa.me/254726724205?text=Hi%20Fraciah%2C%20I%20saw%20your%20fashion%20page%20and%20I%27m%20interested%20in%20an%20item!"
+		   class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+			<i class="fab fa-whatsapp"></i>
+			<span class="wa-label">Chat with us</span>
+		</a>
+
+		<!-- Scripts -->
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/header.js"></script>
+		<script src="assets/js/mimmo.js"></script>
+		
+
+		<script>
+			/* ─── GALLERY TABS ─── */
+			const tabs = document.querySelectorAll('.gallery-tab');
+			const categories = document.querySelectorAll('.gallery-category');
+
+			tabs.forEach(tab => {
+				tab.addEventListener('click', () => {
+					const target = tab.dataset.category;
+
+					// Update active tab
+					tabs.forEach(t => t.classList.remove('active'));
+					tab.classList.add('active');
+
+					// Show matching category
+					categories.forEach(cat => {
+						cat.classList.remove('active');
+						if (cat.id === 'cat-' + target) {
+							cat.classList.add('active');
+						}
+					});
+				});
+			});
+
+			/* ─── LIGHTBOX ─── */
+			function openLightbox(el) {
+				const img = el.querySelector('img');
+				document.getElementById('lightbox-img').src = img.src;
+				document.getElementById('lightbox').classList.add('open');
+				document.body.style.overflow = 'hidden';
+			}
+
+			function closeLightbox() {
+				document.getElementById('lightbox').classList.remove('open');
+				document.body.style.overflow = '';
+			}
+
+			// Close on backdrop click
+			document.getElementById('lightbox').addEventListener('click', function(e) {
+				if (e.target === this) closeLightbox();
+			});
+
+			// Close on Escape key
+			document.addEventListener('keydown', function(e) {
+				if (e.key === 'Escape') closeLightbox();
+			});
+		</script>
+
+	</body>
+</html>
